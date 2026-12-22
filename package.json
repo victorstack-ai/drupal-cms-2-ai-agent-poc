@@ -24,7 +24,9 @@
     "chai": "^4.4.1",
     "eslint": "^8.56.0",
     "mocha": "^10.4.0",
-    "nock": "^13.5.4",
+    "nock": "^13.5.4"
+  },
+  "dependencies": {
     "node-fetch": "^3.3.2"
   }
 }
